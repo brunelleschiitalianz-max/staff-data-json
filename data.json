@@ -1,1650 +1,230 @@
-[
-  {
-    "id": 1,
-    "question": "Spoil piles (excess soil) should be placed on the uphill slope from an excavation",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 2,
-    "question": "When you climb in and out of the cab it is important to:",
-    "answer": "Use three points of contact at all times.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 3,
-    "question": "Where would you look to ensure the OPS for the excavator is certified and fit for purpose?",
-    "answer": "Certificate plate",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 4,
-    "question": "What must you be before operating an excavator for Northpower?",
-    "answer": "Hold the appropriate unit standard for wheels, tracks and rollers and be authorised by Northpower via the WTC process.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 5,
-    "question": "Where should you look when checking hydraulics on the machine?",
-    "answer": "Under the hoses",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 6,
-    "question": "When completing your daily pre-start check, the reverse wwarning alarm is not working. What should you do?",
-    "answer": "Do not use the excavator. Tag the controls with 'do not operate' and report to NPFleet",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 7,
-    "question": "If operating controls do not return to neutral when released, this may indicate:",
-    "answer": "The hydraulic pressure is low.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 8,
-    "question": "You want to move the excavator into an area, but workers are hand digging there.  What do you do?",
-    "answer": "Shut down the excavator and ask for the area to be cleared. If workers canoot clear the area, you will not work in this area.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 9,
-    "question": "How do you keep people away from the working area while operating the excavator?",
-    "answer": "Discuss it at the tailgate and set up exclusion zones.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 10,
-    "question": "Most excavator related deaths involve a person working near the excavator rather than the operator. Who has primary responsibility to ensure adequate exlusion zones are established?",
-    "answer": "Excavator Operator",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 11,
-    "question": "When the operating controls are released they must:",
-    "answer": "Return to neutral",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 12,
-    "question": "Spoil piles must be a minimum of _____ away from the edge of an excavation?",
-    "answer": "1m",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 13,
-    "question": "your excavator must be fitted with warning devices. At a minimum, this must include __________.",
-    "answer": "A reversing alarm and revolving light",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 14,
-    "question": "When the excavation requires a spotter, how many spotters can you use at one time?",
-    "answer": "1",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 15,
-    "question": "While the digger is in operation, where can the spotter stand?",
-    "answer": "Directly in front of the bucket, a minimum of 1 metre away.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 16,
-    "question": "What information must a quick hitch display?",
-    "answer": "The weight and maximum rated capacity for each lifting point.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 17,
-    "question": "Does retro-fitted equipment need to be certified by a chartered professional engineer?",
-    "answer": "Yes",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 18,
-    "question": "What does OPS stand for?",
-    "answer": "Operator protective structures",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 19,
-    "question": "The operator manual must be kept with the excavator?",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 20,
-    "question": "Do you need to be familiar with the lifting chart before using the excavator to lift a load?",
-    "answer": "Yes",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 21,
-    "question": "Some excavators OPS rely on the door and window being closed to add structural strength. How can you find out if this is the case on your excavator?",
-    "answer": "Look in the operator manual",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 22,
-    "question": "If you don't have the correct pin, can you substitute it for a bolt?",
-    "answer": "No",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 23,
-    "question": "If you are using the digger to lift loads, you must check the lifting eyes and hooks are rated and within the manufacturer's instructions for range and height.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 24,
-    "question": "Why is it important to ensure that lifting shackles and chains can move freely?",
-    "answer": "A trapped chain can break, releasing the load.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 25,
-    "question": "When there is no suitable lifting attachment on the excavator, can you still sling a strop over the teeth of the bucket to lift something?",
-    "answer": "No",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 26,
-    "question": "What problems might you reasonably expect, if they continue the lift in the picture below?",
-    "answer": "Excessive force on the master link and bow shackle",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 27,
-    "question": "When must you wear your seat belt when operating an excavator?",
-    "answer": "All the time.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 28,
-    "question": "When lifting with an excavator, you should ensure the wrist joint on the arm is rotated downwards to avoid over stressing it.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 29,
-    "question": "Why is it important to place spoils away from the edge of an excavation?",
-    "answer": "To help prevent excavation collapse",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 30,
-    "question": "What is the zone of influence?",
-    "answer": "A 45degree angle from the bottom of the excavation out to the ground level",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 31,
-    "question": "Select the authorised quick hitch setups to lock the bucket in place:",
-    "answer": "Pin with a nut and bolt retainer",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 32,
-    "question": "Before using slings and lifting equipment, what must be confirmed?",
-    "answer": "That it is rated, in good condition, and suitable for the task",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 33,
-    "question": "What does FOPS stand for?",
-    "answer": "Falling Object Protective Structure",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 34,
-    "question": "ROPS stands for Roll Over Protective Structure.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 35,
-    "question": "What does COPS stand for?",
-    "answer": "Cabin Operator Protective Structure",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 36,
-    "question": "What does TOPS stand for?",
-    "answer": "Tip Over Protective Structure",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 37,
-    "question": "From which area should a worker safely approach an excavator?",
-    "answer": "From the front left where eye contact can be maintained",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 38,
-    "question": "Which wrist joint position is correct for lifting with an excavator?",
-    "answer": "Neutral or slightly downward",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 39,
-    "question": "The drive sprocket is responsible for moving the excavator tracks.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 40,
-    "question": "How do you control the risk of falling objects when using EWP?",
-    "answer": "Isolate the area underneath the work platform with barriers creating a drop zone.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 41,
-    "question": "When using an EWP, operators must wear a hard hat with _________ on it.",
-    "answer": "a chin strap / harness",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 42,
-    "question": "Poor weather can make an EWP platform unsafe to use.  What can you do to control this?",
-    "answer": "Only use the EWP in the manufacturer's specified wind rating.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 43,
-    "question": "Controls must automatically return to off/neutral when released.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 44,
-    "question": "If you are on the ground by a working live EWP, you should not get too close or touch it without controls. Why?",
-    "answer": "Step and touch potential.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 45,
-    "question": "Every control position must have a red emergency stop control. This should be tested in the pre-start inspection.  What do you do if it does not work?",
-    "answer": "Don't use the EWP, tag it defective and report it.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 46,
-    "question": "What should you consider if you are using an adjustable lanyard to attach your harness system to the anchor of the bucket?",
-    "answer": "Keeping the length of the lanyard as short as practicable to keep you inside.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 47,
-    "question": "What should you do if you need to be rescued from the bucket but the platform cannot be lowered for any reason?",
-    "answer": "Call another EWP so operators can transfer to the rescue bucket.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 48,
-    "question": "How should you measure wind speed?",
-    "answer": "Anemonmeter",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 49,
-    "question": "If you are using the EWP to work on live lines, what specific risks could this create for the people on the ground?",
-    "answer": "Step and touch potential",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 50,
-    "question": "A log book must be kept on the EWP and filled in daily to record pre-start checks.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 51,
-    "question": "EWPs must have safety controls that will stop the boom extending and overturning the EWP.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 52,
-    "question": "The operation manual must be in English and stored in the EWP.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 53,
-    "question": "What should you consider when handling bulky materials in an EWP?",
-    "answer": "The weight/dimensions of the material are within the safe operating capacity of the EWP.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 54,
-    "question": "You must display a certificate of compliance in the EWP to prove it is safe to operate.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 55,
-    "question": "The EWP must have ground level controls so the bucket can be lowered in an emergency.  The controls will override the work platform controls, including the platform emergency stop.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 56,
-    "question": "Have incidents with angle grinders caused fatalities?",
-    "answer": "Yes",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 57,
-    "question": "Industrial grinders typically come in two sizes, 9 inch and 4.5 inch. \nWhich size is banned from all NP sites?",
-    "answer": "9 Inch Grinder",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 58,
-    "question": "How can you prevent entanglement of hair and clothing with the rotating disc?",
-    "answer": "Tie back hair and beards, wear tight fitting clothing, remove jewellery",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 59,
-    "question": "What can you do to prevent projectiles being thrown from work materials, which can cause serious harm?",
-    "answer": "Secure the work piece in a vice or with clamps",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 60,
-    "question": "Where is the best place to find the information on the type of disc that youre about to use?",
-    "answer": "It's printed on the back of the disc",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 61,
-    "question": "Are you allowed to leave a suspended load unattended?",
-    "answer": "No",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 62,
-    "question": "Are you at risk for step and touch potential if the crane or load touches the powerlines?",
-    "answer": "Yes",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 63,
-    "question": "Are you permitted to allow a person to ride upon the lifting hook, slings or suspended load?",
-    "answer": "No",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 64,
-    "question": "Are you permitted to exceed the safe working load at any time?",
-    "answer": "No",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 65,
-    "question": "Are you permitted to lift from in front of the vehicle and slew to the side, on a vehicle where the crane is mounted behind the cab?",
-    "answer": "Yes, but only in accordance with the load chart",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 66,
-    "question": "Do you continue the lift if you experience a problem when conducting a trial lift?",
-    "answer": "No",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 67,
-    "question": "Do you continue working if the stabiliser pad sinks into the ground?",
-    "answer": "No",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 68,
-    "question": "During the tailgate discussion, you should ensure everyone understands the risks and controls around the crane",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 69,
-    "question": "How do you control load swing?",
-    "answer": "Taglines",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 70,
-    "question": "How do you keep people away from the working area while operating the crane?",
-    "answer": "Discuss it at the tailgate and set up exclusion zones and barriers.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 71,
-    "question": "If the load has an uneven weight distribution, how would you check the load has been slung correctly?",
-    "answer": "Do a test lift to assess balance.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 72,
-    "question": "If you are a competent person, the minimum approach distance the crane or load can be from voltages below 1000v without a satisfactory PVC covering is 0.15",
-    "answer": "False",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 73,
-    "question": "If you are a competent person, the minimum approach distance the crane or load can be from voltages below 66kv is 1.5 metres.",
-    "answer": "False",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 74,
-    "question": "In what position should the stabilisers be when in transit?",
-    "answer": "Locked in the transit position. crane is functioning correctly and stabilizers are in transport mode.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 75,
-    "question": "Is it safe to operate stabiliser controls while the boom is elevated?",
-    "answer": "No",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 76,
-    "question": "Load swing is when the crane slews suddenly and can cause the truck to tip",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 77,
-    "question": "On crane A, can you lift 1700kg to 10m?",
-    "answer": "No",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 78,
-    "question": "On crane C, can you lift 620kg to 18.5m?",
-    "answer": "Yes",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 79,
-    "question": "Regardless of distance, there must be a 45 degree angle from the stabiliser foot to base edge",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 80,
-    "question": "Select the image of the basket hitch",
-    "answer": "D",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 81,
-    "question": "Select the image of the bridle hitch",
-    "answer": "B",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 82,
-    "question": "Select the image of the choker hitch",
-    "answer": "C",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 83,
-    "question": "Select the image of the vertical hitch",
-    "answer": "A",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 84,
-    "question": "Select the picture that demonstrates the correct way to position the stabiliser leg.",
-    "answer": "B",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 85,
-    "question": "Select the picture that signals slewing",
-    "answer": "D",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 86,
-    "question": "Select the picture that signals to lower the boom",
-    "answer": "F",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 87,
-    "question": "Stabilisers or tyres should not be setup closer than 1.5 times the depth of an excavation in sandy or gravel soils",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 88,
-    "question": "What action would you take if you found any defective equipment?",
-    "answer": "Do not use, tag it and report it.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 89,
-    "question": "What must you do to prevent slippage when using a basket hitch?",
-    "answer": "Balance the load",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 90,
-    "question": "What procedures must be followed when setting up a crane on a sloaping surface?",
-    "answer": "Set stabilizers on the down side first to balance the crane.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 91,
-    "question": "What ratio should the footplate cover be compared to the size of the stabiliser feet?",
-    "answer": "3 times greater than feet",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 92,
-    "question": "What should you check when working on a site that has recently filled trenches?",
-    "answer": "Check trenches have been firmly packed down and that you have enough packing to operate the crane.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 93,
-    "question": "What should you do if a severe storm is approaching?",
-    "answer": "Lower the load, stop work & pack up the crane if required.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 94,
-    "question": "What should you do if you are given a signal that is unknown or incorrect?",
-    "answer": "Stop working and clarify the signal.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 95,
-    "question": "What should you do if you operate a hydraulic control and one of the hoses starts to develop a bubble on the side?",
-    "answer": "Lower the load, stop work, tag and report defect.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 96,
-    "question": "What three checks must be made to ensure the load is safe when it's suspended?",
-    "answer": "The load is correctly slung,  crane is functioning correctly and stabilizer footing is secure.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 97,
-    "question": "When must you use a hook with a latch?",
-    "answer": "At all times",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 98,
-    "question": "When slewing a load operating at its maximum lifts, what precautions should you take?",
-    "answer": "Avoid jerky movements",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 99,
-    "question": "Where should you be when operating the stabilisers?",
-    "answer": "Standing clear where you can see them",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 100,
-    "question": "Who can attach a load to a crane's hook?",
-    "answer": "Crane Operator / Rigging Operator",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 101,
-    "question": "Who is responsible for checking all lifting gear, such as chains and slings?",
-    "answer": "Crane Operator / Competent Rigger",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 102,
-    "question": "Who should assess the loads before lifting?",
-    "answer": "Crane Operator / Rigging Operator",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 103,
-    "question": "To help cables go through ducts we use:",
-    "answer": "Lubricant",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 104,
-    "question": "It is important to check the __________ radius before laying cables.",
-    "answer": "Bending",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 105,
-    "question": "A __________ has to be completed at the working location so all hazards can be identified before commencing work.",
-    "answer": "Tailgate",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 106,
-    "question": "A cable hauler has to be firmy secured by pinning to the floor or attaching to a vehicle before use.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 107,
-    "question": "If sharing controls from the excavation are in the way during cable laying operations, you may move it out of the way and continue operating.",
-    "answer": "False",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 108,
-    "question": "You don't need to mo itor the pulling tension once cable laying has commenced.",
-    "answer": "False ",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 109,
-    "question": "When laying cables the beding radius is not important.",
-    "answer": "False",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 110,
-    "question": "The cable hauler barrier/chain cover must be in place before operating.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 111,
-    "question": "Remain well clear of all ropes used for pulling cable that are under tension.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 112,
-    "question": "You do not need an exclusion zone when ropes are under tension, it's unlikely for a breakage to occur if the load changes.",
-    "answer": "False ",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 113,
-    "question": "Fuel and oil levels must be checked before operating the cable hauler.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 114,
-    "question": "During cable pulling, what is the correct practice?",
-    "answer": "Monitor tension continuously, control angles, apply lubricant when required, and stay within bending and tension limits",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 115,
-    "question": "What is potential?",
-    "answer": "Voltage.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 116,
-    "question": "What is the minimum allowable distance for a competent worker in the competent work zone for 11kv?",
-    "answer": "600mm",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 117,
-    "question": "From what height must a fall arrest system be used?",
-    "answer": "Where there is a risk of harm from falling.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 118,
-    "question": "Which section of Safety Manual Electricity Industry deals with PPE, including its use, care and reference material?",
-    "answer": "Part 2 section 13",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 119,
-    "question": "Is a harness required when using a Mobile Elevating Work Platform?",
-    "answer": "Yes",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 120,
-    "question": "What is the minimum rating of an anchor point for single attachment?",
-    "answer": "15kn",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 121,
-    "question": "Trees must be cut, trimmed and pruned to what standard?",
-    "answer": "Acceptable arboricultural standards",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 122,
-    "question": "When work is being carried out in the competent worker zone, at least one competent worker is required to be onsite at all times",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 123,
-    "question": "Who determines the zone tree defects fall into?",
-    "answer": "The competent worker(s) on site",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 124,
-    "question": "What does VHF mean?",
-    "answer": "Very High Frequency",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 125,
-    "question": "What is the main purpose for having our Northpower Radio Telephone network?",
-    "answer": "Allow contact between the Office Engineers and Administration Teams.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 126,
-    "question": "What is the “Warbler” function used for?",
-    "answer": "The Control Operator or Dispatcher to acknowledge your call if they’re busy at the time.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 127,
-    "question": "What is the name of the alphabet that we use when spelling a word over the RT?",
-    "answer": "Phonetic Alphabet",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 128,
-    "question": "Which RT channel should be used for the Western Whangarei area?",
-    "answer": "Channel 1 – Maunu Repeate",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 129,
-    "question": "Which RT channel covers all southern areas from Ruakaka to Kaiwaka and Mangawhai?",
-    "answer": "Channel 2 – Brynderwyn Repeater",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 130,
-    "question": "Which RT channel is used for mobile-to-mobile communication?",
-    "answer": "Channel 6 – Simplex Channel",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 131,
-    "question": "Which RT channel covers Central and West Coast areas including Kaipara through to Mangawhai?",
-    "answer": "Channel 4 – Huruiki Repeater",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 132,
-    "question": "What does the radio term “Over” mean?",
-    "answer": "I have finished speaking and it is your turn to talk",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 133,
-    "question": "“Say again” means you did not hear or understand the message and want it repeated.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 134,
-    "question": "“Stand-by” means the message has been received but a response will be delayed.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 135,
-    "question": "“Go ahead” means the receiver is ready to hear your message.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 136,
-    "question": "“Roger” confirms that the message has been received and understood.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 137,
-    "question": "“Out” means the conversation is finished and the channel is free for other users.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 138,
-    "question": "Is it mandatory to have a current Safety Data Sheet for each of the hazardous substances in your workplace?",
-    "answer": "Yes",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 139,
-    "question": "Where is the best place to search for an SDS when you need one?",
-    "answer": "The Colligo App on your iPad",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 140,
-    "question": "What does this Pictogram refer to?",
-    "answer": "Health Hazard",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 141,
-    "question": "Who are the workers that need to understand how to use an SDS?",
-    "answer": "All Northpower workers",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 142,
-    "question": "Are condensed Safety Data Sheets allowable at Northpower?",
-    "answer": "Yes",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 143,
-    "question": "What is the first section of an SDS you should review if someone has just spilled a chemical in their eye?",
-    "answer": "Section 4: First Aid",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 144,
-    "question": "If a spill occurs on site, where do you find the information on how to contain and clean up the spill?",
-    "answer": "Section 6 of the SDS (Accidental Release Measures)",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 145,
-    "question": "What should you fit to your chainsaw when transporting it?",
-    "answer": "A bar cover so that you cannot cut yourself accidentally. ",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 146,
-    "question": "When cutting, what must you match the size of your chainsaw to?",
-    "answer": "Size of the material to be cut",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 147,
-    "question": "Top handled chainsaws have the rear handle positioned over the top of the engine and are designed to jbe used only in trees by trained arborists. What risk is increased with top handled saws?",
-    "answer": "Kick Back",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 148,
-    "question": "Where must you place your chainbar when starting your petrol saw when working from a bucket?",
-    "answer": "The fibreglass scabbard attached to the outside of the bucket, with the chain brake on.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 149,
-    "question": "What class hearing protection should you wear when using a petrol chainsaw?",
-    "answer": "Depends on the rated noise output from the saw",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 150,
-    "question": "When can you leave your saw running to sharpen or tension the chain?",
-    "answer": "Never",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 151,
-    "question": "Is drop starting an acceptable and safe method of starting a chainsaw?",
-    "answer": "No",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 152,
-    "question": "If you are quickly moving the saw from one cut position to another, but keeping the saw running, what control can you use to stop the chain accidentally moving?",
-    "answer": "Chain Brake",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 153,
-    "question": "What should you do when you inspect a saw before use and find it is damaged?",
-    "answer": "Tag it 'Do no use. Faulty Equipment' and inform your manager",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 154,
-    "question": "What is the most severe risk with drop starting?",
-    "answer": "Loss of control of the chainsaw",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 155,
-    "question": "When is it ok to use a chainsaw one handed?",
-    "answer": "Never",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 156,
-    "question": "What is kick back",
-    "answer": "When the upper part of the bar nose contacts a solid object and causes the saw to be thrown back towards you",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 157,
-    "question": "The purpose of SM-EI part 3 is:",
-    "answer": "To provide consistent rules for working with or on electrical equipment.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 158,
-    "question": "The contractor must dig trail holes to locate the cables in the work area.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 159,
-    "question": "All cables must be treated as alive unless you know where they come from.",
-    "answer": "False",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 160,
-    "question": "Why is mechanical protection provided for underground conductors/vable?",
-    "answer": "To protect against physical damage.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 161,
-    "question": "The person performing the standover has the ability to stop the contractor from working at any point if the plans do not reflect the actual cable layout.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 162,
-    "question": "The phase rotation test is completed at the same point before disconnection and after re-livening.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 163,
-    "question": "What is the required test voltage output of the insulation resistance tester when testing the service main?",
-    "answer": "500V",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 164,
-    "question": "When insulation resistance testing of the phase conductor, the reading has to be (> greater than the value, < less than the value:",
-    "answer": ">1M ohms",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 165,
-    "question": "When insulation resistance testing the neutral conductor, the reading should be (> greater than the value, < less than the value:",
-    "answer": "Zero ohms",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 166,
-    "question": "What is the expected maximum value for urban residential loop impedance tests at the meter board?",
-    "answer": "0.45 ohms",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 167,
-    "question": "If test results are unsatisfactory or the test cannot be completed, the correct actions are to disconnect and tag the phase and neutral conductors at the point of supply, notify your supervisor, manager, project manager, or the Network Dispatch Centre, and leave a card informing the customer if they are not home.",
-    "answer": "True ",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 168,
-    "question": "If you cannot get access to the meter board to do testing you can still liven the installation after your work has been completed.",
-    "answer": "False",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 169,
-    "question": "Work instruction 0051 and Test sheet 0051/1 are MANDATORY.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 170,
-    "question": "What is the primary purpose of supervision in the context of workplace health and safety?",
-    "answer": "To ensure safety for all",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 171,
-    "question": "A PIC should ensure that all work is done while meeting the health and safety requirements of staff, the public and property.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 172,
-    "question": "Northpower PICs shall apply the stipulated CRCs (Critical Risk Controls) when exposed to Critical Risks at work.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 173,
-    "question": "The PIC is the first responder to an incident or accident.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 174,
-    "question": "If someone is injured, the PIC should provide medical assistance first.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 175,
-    "question": "The most important role of a PIC is to...",
-    "answer": "enforce the safety of the team.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 176,
-    "question": "If you remember one thing about the case law, it is that supervision...",
-    "answer": "should always be proactive to ensure safety.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 177,
-    "question": "The HSWA [Health & Safety at Work Act], emphasises that ...",
-    "answer": "where relevant, a workplace culture should prioritise health and safety.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 178,
-    "question": "Workers who are not deemed competent or qualified require ...",
-    "answer": "direct supervision.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 179,
-    "question": "To ensure safe practices on site, a PIC must have ...",
-    "answer": "communication and leadership skills.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 180,
-    "question": "The supervision requirement for a worker performing PEW (Prescribed Electrical Work) is to be ...",
-    "answer": "directly supervised by a registered person with a practicing license.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 181,
-    "question": "All incidents, and not just notifiable incidents, must be recorded in NPSAFE. [*A notifiable incident is an unplanned event that has the potential for serious risk and endangers or threatens someone's health and safety].",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 182,
-    "question": "In an incident or emergency, a PIC's first responsibility is towards people, then things.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 183,
-    "question": "The order of the steps in the incident management procedure may change depending on the severity of an incident or accident.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 184,
-    "question": "An explosion has occurred and a person has been injured and is unconscious. What is the first thing you should do?",
-    "answer": "Assess your own safety before taking any action.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 185,
-    "question": "When operating mobile plant near live bare equipment (exceeding 1 kV up to 66 kV), competent and authorised persons should maintain a minimum approach distance of:",
-    "answer": "1 metre",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 186,
-    "question": "What do we mean when we refer to an electrically competent or 'competent' person in the electrical industry?",
-    "answer": "Someone who possesses a current practising licence to perform electrical work and renews their licence every two years.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 187,
-    "question": "Restricted area buildings and other worksites are NO SMOKING areas.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 188,
-    "question": "A hazard is anything that can cause harm. If a person's behavior has the potential to cause death, injury, or illness to another person, does this constitute a hazard?",
-    "answer": "Yes",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 189,
-    "question": "What is the Minimum Approach Distance for non competent operators for mobile plant in the vicinity of live bare equipment?",
-    "answer": "4 metres",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 190,
-    "question": "What should you do first if you see a flash, hear a loud bang, and notice smoke coming from a circuit breaker?",
-    "answer": "Evacuate the area of all individuals.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 191,
-    "question": "When carrying equipment or tools into a switchyard with exposed conductors, at what height should you keep them?",
-    "answer": "Below shoulder height.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 192,
-    "question": "What should be used to mark a Permit Area Boundary?",
-    "answer": "A yellow and green rope, tape or plastic chain.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 193,
-    "question": "More than one entry point is permitted in a permit area.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 194,
-    "question": "Circuit breakers may operate at any time without warning.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 195,
-    "question": "Which of the following hazards may be encountered in a Zone Substation Outdoor Switchyard?",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 196,
-    "question": "Knowledge networks like the SM-EI provide safety rules and guidelines for network operations in New Zealand.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 197,
-    "question": "What should you do if you arrive at the site and find another contractor working in the restricted area?",
-    "answer": "Introduce yourself and your purpose, and address potential issues to ensure a smooth workflow.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 198,
-    "question": "More than one Test Permit may be issued for the same isolated equipment.",
-    "answer": "False",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 199,
-    "question": "Prior to livening the HV equipment that has been worked on under an Access or Test Permit, the Permit must be:",
-    "answer": "returned by the Recipient to Network Control (by phone/RT) and canceled by Network Control (Issuer). ",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 200,
-    "question": "The correct switch you are to operate is clearly defined by the:",
-    "answer": "switch number and street name.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 201,
-    "question": "Under a Test Permit, Issuer Applied Earths may be temporarily removed.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 202,
-    "question": "High voltage access and test permits are issued by:",
-    "answer": "Network Control",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 203,
-    "question": "There can only be one entry point permitted in a permit area.",
-    "answer": "False",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 204,
-    "question": "Upon receiving several customer complaints, you discover that an HV fuse of an overhead transformer is blown after arriving on site. Your primary responsibility is to restore power. What would you do first?",
-    "answer": "Inform the Control Room of the transformer number before isolating the LV fuses. Then patrol the lines.",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 205,
-    "question": "An Access Permit can be transferred to a new recipient.",
-    "answer": "True",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  },
-  {
-    "id": 206,
-    "question": "Under what circumstance/s might a person who is not authorised or competent be allowed to carry out high voltage (HV) operations?",
-    "answer": "When under the direct supervision of a competent person. ",
-    "image": "",
-    "rationale": "",
-    "diagramExplanation": ""
-  }
-]
+{
+  "users": [
+    {
+      "UserID": "CGreyling",
+      "wtcs": [
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD1A",
+          "dueDate": "26/07/2025",
+          "expDate": "26/08/2025"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD2A",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD2B-1",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD2B-2",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD2B-4",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD4A",
+          "dueDate": "10/10/2025",
+          "expDate": "10/11/2025"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD4B",
+          "dueDate": "10/10/2025",
+          "expDate": "10/11/2025"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD4C",
+          "dueDate": "10/10/2025",
+          "expDate": "10/11/2025"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD6A",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD6B",
+          "dueDate": "10/10/2025",
+          "expDate": "10/11/2025"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD6D",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD6E",
+          "dueDate": "10/10/2025",
+          "expDate": "10/11/2025"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD6F",
+          "dueDate": "09/07/2025",
+          "expDate": "09/08/2025"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD7A",
+          "dueDate": "10/10/2025",
+          "expDate": "10/11/2025"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD7B",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD7D",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD7F",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD7G",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "General Training",
+          "wtc": "TLF1",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "General Training",
+          "wtc": "TSF1",
+          "dueDate": "27/08/2025",
+          "expDate": "27/09/2025"
+        },
+        {
+          "name": "General Training",
+          "wtc": "TS21",
+          "dueDate": "26/07/2025",
+          "expDate": "26/08/2025"
+        },
+        {
+          "name": "Compliance Training",
+          "wtc": "SSI1",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Compliance Training",
+          "wtc": "SSI2",
+          "dueDate": "04/07/2025",
+          "expDate": "04/08/2025"
+        },
+        {
+          "name": "Record Keeping",
+          "wtc": "SCT1",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Vector Competencies",
+          "wtc": "VWTC1",
+          "dueDate": "04/10/2026",
+          "expDate": "04/11/2026"
+        }
+      ]
+    },
+    {
+      "UserID": "Toni_Jones1@gmail.com",
+      "wtcs": [
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD8D",
+          "dueDate": "10/08/2026",
+          "expDate": "10/11/2026"
+        },
+        {
+          "name": "Record Keeping",
+          "wtc": "NPRK23",
+          "dueDate": "10/08/2026",
+          "expDate": "10/11/2026"
+        },
+        {
+          "name": "Record Keeping",
+          "wtc": "NPRK22",
+          "dueDate": "10/11/2025",
+          "expDate": "10/02/2026"
+        },
+        {
+          "name": "Compliance Training",
+          "wtc": "First Aid/CPR",
+          "dueDate": "04/08/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD7J",
+          "dueDate": "04/08/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD2B-2",
+          "dueDate": "10/07/2025",
+          "expDate": "22/08/2025"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD2B-1",
+          "dueDate": "10/08/2026",
+          "expDate": "10/11/2026"
+        },
+        {
+          "name": "Vector Competencies",
+          "wtc": "VWTC1",
+          "dueDate": "04/08/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD1",
+          "dueDate": "04/08/2026",
+          "expDate": "04/11/2026"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD6H",
+          "dueDate": "05/08/2025",
+          "expDate": "05/11/2025"
+        },
+        {
+          "name": "Distribution Framework",
+          "wtc": "NPD1A",
+          "dueDate": "10/08/2026",
+          "expDate": "10/11/2026"
+        }
+      ]
+    }
+  ]
+}
